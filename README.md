@@ -1,16 +1,29 @@
-## Hi there 👋
+# ART.
 
-<!--
-**art-devlab/art-devlab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[Русский](#ru) · [English](#en)
 
-Here are some ideas to get you started:
+## RU
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Независимый разработчик. Создаю цифровые проекты от идеи до реализации.
+
+**Мои проекты:**
+- [LateBraker Hub](https://t.me/LateBrakerHubBot?startapp) — новостное Mini App о Формуле-1.
+- **TortikStoreBot** — Telegram-бот, перенесённый с Python на JavaScript и Telegram Serverless.
+- [ART.](https://art-devlab.deploya.online/) — мой сайт-портфолио.
+
+## EN
+
+Independent developer building digital products, from idea to implementation.
+
+**My projects:**
+- [LateBraker Hub](https://t.me/LateBrakerHubBot?startapp) — a Formula 1 news Mini App.
+- **TortikStoreBot** — a Telegram bot migrated from Python to JavaScript and Telegram Serverless.
+- [ART.](https://art-devlab.deploya.online/) — my personal portfolio website.
+
+## Technologies / Технологии
+
+JavaScript · Python · HTML · CSS · Telegram Serverless · API
+
+## Contact / Связь
+
+[Website](https://art-devlab.deploya.online/) · [Telegram](https://t.me/ARTDEVELOPMENT) · [Message me](https://t.me/ARTDEVELOPMENT?direct)
